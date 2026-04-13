@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Frontend Mentor | 3 Column Preview Card</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Frontend Mentor | 3 Column Preview Card">
+  <meta name="keywords" content="Frontend Mentor | 3 Column Preview Card">
+  <link rel="stylesheet" type="text/css" href="css/reset.css">
+  <link rel="stylesheet" type="text/css" href="css/index.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+</head>
+<body class="bg_main test-rows">
+  <!--start here-->
+  <div class="main">
+    <div class="column_preview_card bg_card">
+      <div class="column_preview_container">
+        <ul class="column_preview_list">
+          <li class="bg_orange list_col">
+              <div class="list_thumb"><img src="images/icon-sedans.svg" alt=""></div>
+              <div class="list_content" data-mh="list_content">
+                <p class="list_ttl text_primary">SEDANS</p>
+                <p class="list_detail text_secondary">Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city or on your next road trip.</p>
+              </div>
+              <div class="list_footer"><a href="#" class="btn text_orange">Learn More</a></div>
+          </li>
+          <li class="bg_cyan list_col">
+              <div class="list_thumb"><img src="images/icon-suvs.svg" alt=""></div>
+              <div class="list_content" data-mh="list_content">
+                <p class="list_ttl text_primary">SUVS</p>
+                <p class="list_detail text_secondary">Take an SUV for its spacious interior, power and versatility. Perfect for your next family vacation and off-road adventures.</p>
+              </div>
+              <div class="list_footer"><a href="#" class="btn text_cyan">Learn More</a></div>
+          </li>
+          <li class="bg_teal list_col">
+              <div class="list_thumb"><img src="images/icon-luxury.svg" alt=""></div>
+              <div class="list_content" data-mh="list_content">
+                <p class="list_ttl text_primary">LUXURY</p>
+                <p class="list_detail text_secondary">Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury rental and arrive in style.</p>
+              </div>
+              <div class="list_footer"><a href="#" class="btn text_teal">Learn More</a></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/matchHeight.js"></script>
+  <script type="text/javascript">
+    (function() {
+      $(function() {
+        var byRow = $('body').hasClass('test-rows');
+        // apply matchHeight to each item container's items
+        $('.column_preview_list').each(function() {
+          $(this).children('.list_col').matchHeight({
+              byRow: byRow
+          });
+        });
+      });
+    })();
+  </script>
+  <!--/end here-->
+</body>
+</html>
